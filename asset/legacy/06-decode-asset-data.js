@@ -1,7 +1,6 @@
 // Imports
 const Web3 = require("web3");
 const { ERC725 } = require("@erc725/erc725.js");
-require("isomorphic-fetch");
 const LSP4schema = require("@erc725/erc725.js/schemas/LSP4DigitalAsset.json");
 
 // Sample addresses
