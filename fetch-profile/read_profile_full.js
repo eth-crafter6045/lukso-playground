@@ -50,6 +50,6 @@ fetchProfile(SAMPLE_PROFILE_ADDRESS).then((profileData) =>
 );
 
 // Step 2
-/* fetchProfileData(SAMPLE_PROFILE_ADDRESS).then((profileData) =>
+fetchProfileData(SAMPLE_PROFILE_ADDRESS).then((profileData) =>
   console.log(JSON.stringify(profileData, undefined, 2))
-);*/
+);
